@@ -1,0 +1,110 @@
+/* 📦 Card principal */
+.card {
+    border-radius: var(--radius);
+    /* cantos arredondados */
+    margin: var(--space-2);
+    /* espaço externo */
+    margin-bottom: var(--space-2);
+    /* espaço entre cards */
+    display: flex;
+    flex-direction: row;
+    /* avatar + info lado a lado */
+    box-shadow: 0 1px 3px var(--shadow-color-small);
+    /* sombra leve */
+    color: var(--foreground);
+    /* texto principal */
+    width: 90%;
+    /* ocupa quase toda a largura */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    /* animação hover */
+    cursor: pointer;
+    background-color: var(--card);
+    /* fundo do card */
+    padding: var(--space-3);
+    /* espaço interno */
+}
+
+/* ✨ Hover no card */
+.card:hover {
+    transform: scale(1.03);
+    /* leve zoom */
+    box-shadow: 0 2px 5px var(--shadow-color-large);
+    /* sombra mais forte */
+}
+
+/* 🖼️ Avatar do perfil */
+.ProfileAvatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    /* não encolhe */
+    margin-right: var(--space-3);
+}
+
+.ProfileAvatar img {
+    max-width: 80px;
+    max-height: 80px;
+    border-radius: 50%;
+    /* círculo */
+    object-fit: cover;
+    /* ajusta a imagem sem distorcer */
+}
+
+/* 📝 Info principal do card */
+.info {
+    flex: 1;
+    /* ocupa espaço restante */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0;
+    /* remove margens internas duplicadas */
+}
+
+/* 🏷️ Nome do perfil */
+.name {
+    margin: var(--space-1) 0 var(--space-2) 0;
+    /* margem superior e inferior */
+    font-size: var(--font-lg);
+    /* tamanho grande */
+    font-weight: 700;
+    /* negrito */
+    color: var(--foreground);
+}
+
+/* 🔹 Rodapé do card (estrelas, localização) */
+.footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    width: 100%;
+    margin-top: var(--space-1);
+}
+
+/* ⭐ Sistema de estrelas */
+.stars {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: var(--space-1);
+}
+
+.stars span {
+    font-size: var(--font-sm);
+    /* tamanho pequeno para estrelas */
+    color: var(--accent);
+    /* cor de destaque para estrelas */
+}
+
+/* 📍 Localização */
+.local {
+    font-size: var(--font-xs);
+    /* menor fonte */
+    opacity: 0.8;
+    /* leve transparência */
+    text-align: right;
+    color: var(--muted-foreground);
+    /* cor secundária */
+}

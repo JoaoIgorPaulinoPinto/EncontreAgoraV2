@@ -1,26 +1,216 @@
-@import "tailwindcss";
+/* Ícone do toggle da navbar sempre branco */
+.navbar-light .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
 
+/* --- Tema Claro --- */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* --- Espaçamentos --- */
+  --space-0: 0;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* --- Fontes --- */
+  --font-xs: 0.75rem;
+  --font-sm: 0.875rem;
+  --font-md: 1rem;
+  --font-lg: 1.125rem;
+  --font-xl: 1.25rem;
+  --font-2xl: 1.5rem;
+  --font-3xl: 1.875rem;
+  --font-4xl: 2.25rem;
+  --font-5xl: 3rem;
+
+  /* --- Radius (arredondamento) --- */
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  --radius-full: 9999px;
+
+  /* --- Ícones e Botões --- */
+  --icon-sm: 1rem;
+  --icon-md: 1.25rem;
+  --icon-lg: 1.5rem;
+  --icon-xl: 2rem;
+
+  --btn-sm: 2rem;
+  --btn-md: 2.5rem;
+  --btn-lg: 3rem;
+
+  /* --- Cores Light Theme --- */
+  --background: oklch(0.95 0.02 260);
+  /* fundo geral claro */
+  --background-sec-color: oklch(0.98 0.01 260);
+  /* secundário */
+  --foreground: oklch(0.15 0 0);
+  /* texto escuro */
+
+  --card: oklch(0.98 0.01 260);
+  /* fundo de cards */
+  --card-foreground: oklch(0.15 0 0);
+  /* texto em cards */
+
+  --popover: oklch(0.98 0.01 260);
+  --popover-foreground: oklch(0.15 0 0);
+
+  --primary: oklch(0.65 0.2 250);
+  --primary-foreground: oklch(0.98 0 0);
+
+  --secondary: oklch(0.55 0.14 320);
+  --secondary-foreground: oklch(0.05 0 0);
+
+  --muted: oklch(0.75 0.05 260);
+  --muted-foreground: oklch(0.35 0.02 260);
+
+  --accent: oklch(0.72 0.18 160);
+  --accent-foreground: oklch(0.05 0 0);
+
+  --destructive: oklch(0.9 0.25 30);
+  --destructive-foreground: oklch(0.05 0 0);
+
+  --border: oklch(0.8 0.04 260);
+  --input: oklch(0.95 0.04 260);
+  --ring: oklch(0.7 0.1 250);
+
+  --sidebar: oklch(0.98 0.01 260);
+  --sidebar-foreground: oklch(0.15 0 0);
+  --sidebar-primary: oklch(0.65 0.2 250);
+  --sidebar-primary-foreground: oklch(0.98 0 0);
+  --sidebar-accent: oklch(0.55 0.14 320);
+  --sidebar-accent-foreground: oklch(0.05 0 0);
+  --sidebar-border: oklch(0.8 0.04 260);
+  --sidebar-ring: oklch(0.7 0.1 250);
+
+  --radius: 0.625rem;
+
+  --shadow-color-small: rgba(0, 0, 0, 0.05);
+  --shadow-color-medium: rgba(0, 0, 0, 0.15);
+  --shadow-color-large: rgba(0, 0, 0, 0.3);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+html.dark {
+  /* --- Espaçamentos --- */
+  --space-0: 0;
+  --space-1: 0.25rem;
+  /* 4px */
+  --space-2: 0.5rem;
+  /* 8px */
+  --space-3: 0.75rem;
+  /* 12px */
+  --space-4: 1rem;
+  /* 16px */
+  --space-5: 1.25rem;
+  /* 20px */
+  --space-6: 1.5rem;
+  /* 24px */
+  --space-8: 2rem;
+  /* 32px */
+  --space-10: 2.5rem;
+  /* 40px */
+  --space-12: 3rem;
+  /* 48px */
+  --space-16: 4rem;
+  /* 64px */
+  --space-20: 5rem;
+  /* 80px */
+  --space-24: 6rem;
+  /* 96px */
+  --space-32: 8rem;
+  /* 128px */
+  /* --- Fontes --- */
+  --font-xs: 0.75rem;
+  /* 12px */
+  --font-sm: 0.875rem;
+  /* 14px */
+  --font-md: 1rem;
+  /* 16px */
+  --font-lg: 1.125rem;
+  /* 18px */
+  --font-xl: 1.25rem;
+  /* 20px */
+  --font-2xl: 1.5rem;
+  /* 24px */
+  --font-3xl: 1.875rem;
+  /* 30px */
+  --font-4xl: 2.25rem;
+  /* 36px */
+  --font-5xl: 3rem;
+  /* 48px */
+  /* --- Radius (arredondamento) --- */
+  --radius-xs: 0.25rem;
+  /* 4px */
+  --radius-sm: 0.375rem;
+  /* 6px */
+  --radius-md: 0.5rem;
+  /* 8px */
+  --radius-lg: 0.75rem;
+  /* 12px */
+  --radius-xl: 1rem;
+  /* 16px */
+  --radius-2xl: 1.5rem;
+  /* 24px */
+  --radius-full: 9999px;
+  /* pill / círculo */
+  /* --- Ícones e Botões --- */
+  --icon-sm: 1rem;
+  /* 16px */
+  --icon-md: 1.25rem;
+  /* 20px */
+  --icon-lg: 1.5rem;
+  /* 24px */
+  --icon-xl: 2rem;
+  /* 32px */
+  --btn-sm: 2rem;
+  /* altura 32px */
+  --btn-md: 2.5rem;
+  /* altura 40px */
+  --btn-lg: 3rem;
+  /* altura 48px */
+  /* --- Tema Escuro (cores já definidas por você) --- */
+  --background: oklch(0.18 0.02 270);
+  --background-sec-color: oklch(0.22 0.03 260);
+  --foreground: oklch(0.95 0.02 260);
+  --card: oklch(0.22 0.04 270);
+  --card-foreground: oklch(0.95 0 0);
+  --popover: oklch(0.22 0.03 270);
+  --popover-foreground: oklch(0.95 0 0);
+  --primary: oklch(0.65 0.2 250);
+  --primary-foreground: oklch(0.98 0 0);
+  --secondary: oklch(0.55 0.14 320);
+  --secondary-foreground: oklch(0.98 0 0);
+  --muted: oklch(0.35 0.05 270);
+  --muted-foreground: oklch(0.75 0.02 270);
+  --accent: oklch(0.72 0.18 160);
+  --accent-foreground: oklch(0.15 0 0);
+  --destructive: oklch(0.6 0.25 30);
+  --destructive-foreground: oklch(0.98 0 0);
+  --border: oklch(0.3 0.04 260);
+  --input: oklch(0.35 0.04 260);
+  --ring: oklch(0.7 0.1 250);
+  --sidebar: oklch(0.22 0.03 270);
+  --sidebar-foreground: oklch(0.95 0 0);
+  --sidebar-primary: oklch(0.65 0.2 250);
+  --sidebar-primary-foreground: oklch(0.98 0 0);
+  --sidebar-accent: oklch(0.55 0.14 320);
+  --sidebar-accent-foreground: oklch(0.98 0 0);
+  --sidebar-border: oklch(0.3 0.04 260);
+  --sidebar-ring: oklch(0.7 0.1 250);
+  --radius: 0.625rem;
+  --shadow-color-small: rgba(0, 0, 0, 0.1);
+  --shadow-color-medium: rgba(0, 0, 0, 0.25);
+  --shadow-color-large: rgba(0, 0, 0, 0.45);
 }

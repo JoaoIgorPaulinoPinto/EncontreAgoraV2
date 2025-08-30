@@ -1,0 +1,121 @@
+/* 🌟 Container do slider */
+.container {
+    display: flex;
+    flex-direction: row;
+    /* organiza verticalmente label + slider */
+    gap: var(--space-2);
+    /* espaço entre os elementos */
+    margin: var(--space-2);
+    padding: var(--space-2);
+    align-items: center;
+}
+
+/* 🖖 Wrapper do slider (para posicionar a label acima) */
+.sliderWrapper {
+    margin: var(--space-2);
+    position: relative;
+    width: 90%;
+    /* ocupa 90% da largura do container */
+}
+
+/* 🔢 Label do valor atual do slider */
+.valueLabel {
+    position: absolute;
+    top: -1.2rem;
+    /* posiciona acima do thumb */
+    left: 50%;
+    /* começa no centro do slider */
+    transform: translateX(-50%);
+    /* centraliza horizontalmente */
+    font-weight: bold;
+    font-size: var(--font-sm);
+    /* tamanho legível */
+    color: var(--foreground);
+    /* cor do texto */
+    background: var(--background-sec-color);
+    /* fundo leve para destaque */
+    padding: 0.15rem 0.4rem;
+    /* pequeno espaçamento */
+    border-radius: var(--radius-sm);
+    /* cantos arredondados */
+    box-shadow: 0 1px 3px var(--shadow-color-small);
+    /* sombra discreta */
+    min-width: 40px;
+    /* garante largura mínima */
+    text-align: center;
+}
+
+/* 🎚️ Slider em si */
+.rangeInput {
+    width: 100%;
+    /* ocupa toda a largura do wrapper */
+    margin-top: var(--space-2);
+    appearance: none;
+    -webkit-appearance: none;
+    /* remove estilo padrão do browser */
+    background: transparent;
+    /* fundo transparente para customização */
+    cursor: pointer;
+}
+
+/* --- Track do slider --- */
+.rangeInput::-webkit-slider-runnable-track {
+    width: 100%;
+    height: 0.4rem;
+    /* altura da barra */
+    background: var(--muted);
+    /* cor do track */
+    border-radius: var(--radius-full);
+}
+
+.rangeInput::-moz-range-track {
+    width: 100%;
+    height: 0.4rem;
+    background: var(--muted);
+    border-radius: var(--radius-full);
+}
+
+/* --- Thumb do slider --- */
+.rangeInput::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    height: 1.2rem;
+    /* tamanho do thumb */
+    width: 1.2rem;
+    background: var(--primary);
+    /* cor principal */
+    border-radius: var(--radius-full);
+    border: 2px solid var(--foreground);
+    margin-top: -0.4rem;
+    /* centraliza o thumb na track */
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.rangeInput::-webkit-slider-thumb:hover {
+    background: var(--accent);
+    /* muda ao passar mouse */
+    transform: scale(1.1);
+    /* leve aumento */
+}
+
+.rangeInput::-moz-range-thumb {
+    height: 1.2rem;
+    width: 1.2rem;
+    background: var(--primary);
+    border-radius: var(--radius-full);
+    border: 2px solid var(--foreground);
+}
+
+/* 🎨 Foco no slider */
+.rangeInput:focus {
+    outline: none;
+    /* remove contorno padrão */
+}
+
+.rangeInput:focus::-webkit-slider-thumb {
+    box-shadow: 0 0 0 3px var(--ring);
+    /* destaque no foco */
+}
+
+.rangeInput:focus::-moz-range-thumb {
+    box-shadow: 0 0 0 3px var(--ring);
+}

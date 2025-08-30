@@ -1,0 +1,92 @@
+/* 🌐 Container principal do dropdown */
+.dropdown {
+    position: relative;
+    min-width: 90%;
+    margin: 10px;
+}
+
+/* 📌 Cabeçalho do dropdown (o botão que abre) */
+.dropdownHeader {
+    background-color: var(--background-sec-color);
+    /* fundo secundário, destaque leve */
+    color: var(--foreground);
+    /* texto principal */
+    padding: 0.5rem;
+    border-radius: var(--radius);
+    box-shadow: 0 2px 8px var(--shadow-color-small);
+    /* sombra leve */
+    cursor: pointer;
+    text-align: center;
+    transition: box-shadow 0.2s ease, background-color 0.2s ease;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+}
+
+.dropdownHeader:hover {
+    background-color: var(--background-thir-color);
+    /* muda leve o fundo ao hover */
+    box-shadow: 0 2px 8px var(--popover);
+    /* sombra mais forte no hover */
+}
+
+/* 📜 Lista de opções */
+.dropdownList {
+    max-height: var(--space-32);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: var(--background-sec-color);
+    /* fundo igual ao cabeçalho */
+    border-radius: 0 0 var(--radius) var(--radius);
+    /* cantos inferiores arredondados */
+    box-shadow: 0 4px 12px var(--shadow-color-small);
+    /* sombra mais marcada */
+    z-index: 1000;
+    max-height: var(--space-32);
+    overflow-y: auto;
+    /* adiciona scroll vertical */
+}
+
+
+/* Scroll estilizado (opcional) */
+.dropdownList::-webkit-scrollbar {
+    width: 6px;
+}
+
+.dropdownList::-webkit-scrollbar-track {
+    background: var(--background-sec-color);
+    border-radius: var(--radius);
+}
+
+.dropdownList::-webkit-scrollbar-thumb {
+    background: var(--muted);
+    border-radius: var(--radius);
+}
+
+.dropdownList::-webkit-scrollbar-thumb:hover {
+    background: var(--accent);
+}
+
+/* 🎯 Opções individuais */
+.dropdownItem {
+    padding: 0.75rem;
+    cursor: pointer;
+    color: var(--foreground);
+    /* cor padrão do texto */
+    text-align: center;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* 🔦 Efeito hover em cada item */
+.dropdownItem:hover {
+    background-color: var(--border);
+    /* leve realce */
+    color: var(--text-prim-color);
+    /* reforça a leitura */
+}
