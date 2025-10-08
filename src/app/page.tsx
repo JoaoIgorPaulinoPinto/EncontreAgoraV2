@@ -1,10 +1,8 @@
 'use client'
-import BackgroundMap from '@/components/ui/Maps/BackgroundMap'
-import NavigationMenu from '@/components/ui/NavigationMenus/NavgationMenu';
 import ServicesList from '@/components/ui/Listing/ServicesListing/ServicesList';
-import ThemeToggle from '@/components/ThemeToggle';
+import BackgroundMap from '@/components/ui/Maps/BackgroundMap';
+import ThemeToggle from '@/components/ui/ThemeToggle';
 import { useState } from 'react';
-import DropdownFilter from '@/components/ui/Filters/DropdownFilter/DropdownFilter';
 
 export default function HomaPage() {
 

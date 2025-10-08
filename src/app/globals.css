@@ -64,7 +64,7 @@
   --card-foreground: oklch(0.15 0 0);
   /* texto em cards */
 
-  --popover: oklch(0.98 0.01 260);
+  --popover: oklch(24.648% 0.08006 258.536);
   --popover-foreground: oklch(0.15 0 0);
 
   --primary: oklch(0.65 0.2 250);

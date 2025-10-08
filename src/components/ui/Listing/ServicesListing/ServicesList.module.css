@@ -1,138 +1,138 @@
 /* Container principal */
 .ListServices,
 .collapsed {
-    position: absolute;
-    bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    width: 80%;
-    max-width: 80%;
-    background-color: var(--background);
-    color: var(--foreground);
-    border-radius: 1rem 1rem 0 0;
-    padding: 10px;
-    transition: max-height 0.3s ease-in-out;
-    overflow: hidden;
+  justify-content: center;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 80%;
+  max-width: 80%;
+  background-color: var(--background);
+  color: var(--foreground);
+  border-radius: 1rem 1rem 0 0;
+  padding: 10px;
+  transition: max-height 0.3s ease-in-out;
+  overflow: hidden;
 }
 
 /* Expandido */
 .ListServices {
-    max-height: 50vh;
-    /* altura máxima da lista */
+  max-height: calc(80vh - 2rem);
+  /* altura máxima da lista */
 }
 
 /* Colapsado */
 .collapsed {
-    max-height: 3.5rem;
-    /* apenas cabeçalho */
-    cursor: pointer;
+  max-height: 3.5rem;
+  /* apenas cabeçalho */
+  cursor: pointer;
 }
 
 /* Cabeçalho */
 .ListServices h2,
 .collapsed h2 {
-    margin: 0;
-    font-size: 1rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  margin: 0;
+  font-size: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 /* Botão toggle */
 .toggleBtn {
-    background: none;
-    border: none;
-    font-size: 1.5rem;
-    cursor: pointer;
-    color: var(--foreground);
-    padding: 0.3rem 0.6rem;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--foreground);
+  padding: 0.3rem 0.6rem;
 }
 
 /* 🌟 Scroll interno da lista de cards */
 .scrollArea {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-2);
-    margin-top: var(--space-2);
-    overflow-y: auto;
-    /* scroll vertical */
-    overflow-x: hidden;
-    /* esconde horizontal */
-    max-height: calc(50vh - 3.5rem);
-    /* altura = altura total - cabeçalho */
-    scroll-behavior: smooth;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+  overflow-y: auto;
+  /* scroll vertical */
+  overflow-x: hidden;
+  /* esconde horizontal */
+  max-height: calc(50vh - 3.5rem);
+  /* altura = altura total - cabeçalho */
+  scroll-behavior: smooth;
 }
-
 
 /* Desktop Sidebar */
 .desktop {
-    position: absolute;
-    top: 5%;
-    left: 2%;
-    width: 100%;
-    max-width: 500px;
-    height: auto;
-    max-height: 90vh;
-    background-color: var(--background);
-    color: var(--foreground);
-    border-radius: 1rem;
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    overflow: hidden;
-    box-shadow: 0 4px 12px var(--shadow-color-medium);
+  position: absolute;
+  top: 5%;
+  left: 2%;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  max-height: 90vh;
+  background-color: var(--background);
+  color: var(--foreground);
+  border-radius: 1rem;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  overflow: hidden;
+  box-shadow: 0 4px 12px var(--shadow-color-medium);
 }
 
 /* Cabeçalho desktop */
 .title {
-    font-weight: bold;
-    margin-left: var(--space-5);
-    margin-right: var(--space-5);
-    font-size: var(--font-md);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 0;
+  font-weight: bold;
+  margin-left: var(--space-5);
+  margin-right: var(--space-5);
+  font-size: var(--font-md);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0;
 }
 
 .filters {
-    display: flex;
-    flex-direction: column;
-    gap: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
 }
 
 /* Área de scroll interno */
 .desktop .scrollArea {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-2);
-    margin-top: var(--space-2);
-    overflow-y: auto;
-    overflow-x: hidden;
-    max-height: calc(90vh - 4rem);
-    /* altura total - cabeçalho e padding */
-    scroll-behavior: smooth;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+  overflow-y: auto;
+  overflow-x: hidden;
+  max-height: calc(90vh - 4rem);
+  /* altura total - cabeçalho e padding */
+  scroll-behavior: smooth;
 }
 
 /* Scroll estilizado */
-.desktop .scrollArea::-webkit-scrollbar {
-    width: 6px;
+.scrollArea::-webkit-scrollbar {
+  width: 6px;
 }
 
-.desktop .scrollArea::-webkit-scrollbar-track {
-    background: var(--background-sec-color);
-    border-radius: var(--radius);
+.scrollArea::-webkit-scrollbar-track {
+  background: var(--background-sec-color);
+  border-radius: var(--radius);
 }
 
-.desktop .scrollArea::-webkit-scrollbar-thumb {
-    background: var(--muted);
-    border-radius: var(--radius);
+.scrollArea::-webkit-scrollbar-thumb {
+  background: var(--muted);
+  border-radius: var(--radius);
 }
 
-.desktop .scrollArea::-webkit-scrollbar-thumb:hover {
-    background: var(--accent);
+.scrollArea::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
 }
