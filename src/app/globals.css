@@ -181,36 +181,50 @@ html.dark {
   --btn-lg: 3rem;
   /* altura 48px */
   /* --- Tema Escuro (cores já definidas por você) --- */
-  --background: oklch(0.18 0.02 270);
-  --background-sec-color: oklch(0.22 0.03 260);
-  --foreground: oklch(0.95 0.02 260);
-  --card: oklch(0.22 0.04 270);
-  --card-foreground: oklch(0.95 0 0);
-  --popover: oklch(0.22 0.03 270);
-  --popover-foreground: oklch(0.95 0 0);
-  --primary: oklch(0.65 0.2 250);
-  --primary-foreground: oklch(0.98 0 0);
-  --secondary: oklch(0.55 0.14 320);
-  --secondary-foreground: oklch(0.98 0 0);
-  --muted: oklch(0.35 0.05 270);
-  --muted-foreground: oklch(0.75 0.02 270);
-  --accent: oklch(0.72 0.18 160);
-  --accent-foreground: oklch(0.15 0 0);
-  --destructive: oklch(0.6 0.25 30);
-  --destructive-foreground: oklch(0.98 0 0);
-  --border: oklch(0.3 0.04 260);
-  --input: oklch(0.35 0.04 260);
-  --ring: oklch(0.7 0.1 250);
-  --sidebar: oklch(0.22 0.03 270);
-  --sidebar-foreground: oklch(0.95 0 0);
-  --sidebar-primary: oklch(0.65 0.2 250);
-  --sidebar-primary-foreground: oklch(0.98 0 0);
-  --sidebar-accent: oklch(0.55 0.14 320);
-  --sidebar-accent-foreground: oklch(0.98 0 0);
-  --sidebar-border: oklch(0.3 0.04 260);
-  --sidebar-ring: oklch(0.7 0.1 250);
-  --radius: 0.625rem;
-  --shadow-color-small: rgba(0, 0, 0, 0.1);
-  --shadow-color-medium: rgba(0, 0, 0, 0.25);
-  --shadow-color-large: rgba(0, 0, 0, 0.45);
+  /* --- Cores base escuras --- */
+  --background: #1a1d21; /* cinza chumbo de fundo */
+  --background-sec-color: #23262b; /* painel interno */
+  --foreground: #f3f4f6; /* texto claro */
+
+  --card: #24272d;
+  --card-foreground: #f3f4f6;
+
+  --popover: #2c3036;
+  --popover-foreground: #f3f4f6;
+
+  /* --- Ações --- */
+  --primary: #3b82f6; /* azul moderno */
+  --primary-foreground: #ffffff;
+
+  --secondary: #6b7280; /* cinza elegante */
+  --secondary-foreground: #ffffff;
+
+  --accent: #818cf8; /* roxo suave */
+  --accent-foreground: #ffffff;
+
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+
+  /* --- UI etc --- */
+  --muted: #374151;
+  --muted-foreground: #d1d5db;
+
+  --border: #2f3338;
+  --input: #2f3338;
+  --ring: #3b82f6;
+
+  /* --- Sidebar --- */
+  --sidebar: #1f2227;
+  --sidebar-foreground: #e5e7eb;
+  --sidebar-primary: #4f46e5;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #3b82f6;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #2f3338;
+  --sidebar-ring: #4f46e5;
+
+  /* --- Sombra --- */
+  --shadow-color-small: rgba(0, 0, 0, 0.2);
+  --shadow-color-medium: rgba(0, 0, 0, 0.35);
+  --shadow-color-large: rgba(0, 0, 0, 0.5);
 }

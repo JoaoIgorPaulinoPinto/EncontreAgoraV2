@@ -1,4 +1,5 @@
 /* Container principal */
+/* Container principal */
 .ListServices,
 .collapsed {
   justify-content: center;
@@ -67,26 +68,25 @@
   scroll-behavior: smooth;
 }
 
-/* Desktop Sidebar */
 .desktop {
-  position: absolute;
-  top: 5%;
-  left: 2%;
-  width: 100%;
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  right: 10px; /* opcional, se quiser margem também do lado direito */
+  bottom: 10px; /* opcional, se quiser respeitar embaixo */
+
   max-width: 500px;
-  height: auto;
-  max-height: 90vh;
+  max-height: 100%;
   background-color: var(--background);
   color: var(--foreground);
-  border-radius: 1rem;
-  padding: 20px;
+  border-radius: 0.5rem;
+  padding: 10px;
   display: flex;
   flex-direction: column;
   align-items: stretch;
   overflow: hidden;
   box-shadow: 0 4px 12px var(--shadow-color-medium);
 }
-
 /* Cabeçalho desktop */
 .title {
   font-weight: bold;

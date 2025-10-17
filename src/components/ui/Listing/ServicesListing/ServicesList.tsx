@@ -33,7 +33,6 @@ export default function ServicesList() {
                 showContent && (
                     <>
                         <div className={styles.filters}>
-
                             <DistanceSelectorFilter />
                             <DropdownFilter
                                 options={["Serviço 1", "Serviço 2", "Serviço 3", "Serviço 4", "Serviço 5"]}
@@ -41,7 +40,6 @@ export default function ServicesList() {
                                 onSelect={(value) => console.log("Selecionado:", value)}
                             />
                         </div>
-
 
                         <div className={styles.scrollArea}>
                             <CardList />

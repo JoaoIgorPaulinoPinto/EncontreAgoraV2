@@ -1,19 +1,16 @@
 /* 📦 Card principal */
 .card {
-  border-radius: var(--radius);
-  margin: var(--space-1) auto;
   display: flex;
   flex-direction: row;
   align-items: center;
   box-shadow: 0 1px 3px var(--shadow-color-small);
   color: var(--foreground);
-  width: 90%;
-  max-width: 600px;
+  width: 100%;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
   cursor: pointer;
-  background-color: var(--card);
-  padding: var(--space-1);
+  padding: var(--space-2);
   gap: var(--space-1-5);
+  border-bottom: 1px solid var(--border);
 }
 
 /* ✨ Hover */
